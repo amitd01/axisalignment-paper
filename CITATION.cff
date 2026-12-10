@@ -1,0 +1,35 @@
+# Citation metadata for GitHub's "Cite this repository" button and for Zenodo.
+# Keep title, authors and licence identical to .zenodo.json and paper/main.tex.
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+type: software
+title: "Alignment's Diversity Cost Is Carried by a Small Part of the Shift: Stage-resolved measurement across four post-training pipelines (code, results and pre-registrations)"
+authors:
+  - family-names: Das
+    given-names: Amit
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0003-7275-6616"
+repository-code: "https://github.com/amitd01/axisalignment-paper"
+license: CC-BY-4.0
+version: 1.0.0
+keywords:
+  - language models
+  - alignment
+  - RLHF
+  - preference optimization
+  - output diversity
+  - mode collapse
+  - post-training
+  - typicality bias
+  - pre-registration
+preferred-citation:
+  type: article
+  title: "Alignment's Diversity Cost Is Carried by a Small Part of the Shift: Stage-resolved measurement across four post-training pipelines"
+  authors:
+    - family-names: Das
+      given-names: Amit
+      affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0003-7275-6616"
+  year: 2026
+  status: preprint
+  abstract: "Post-training alignment reduces the diversity of language model outputs, and the loss is widely attributed to reinforcement learning on human preferences, with typicality bias - a reweighting toward what the base model already found likely - offered as its mechanism. We measure both against four pipelines that publish every intermediate checkpoint: OLMo-2-0425-1B, OLMo-2-1124-7B, OLMo-2-1124-13B and Llama-3.1-Tulu-3-8B, taking diversity to mean next-token entropy at the scored positions. Composition and consequence come apart: a typicality-aligned component accounts for a minority of each stage's log-probability shift (at most 2.2% of variance for instruction tuning and 7.1% for the preference stage unweighted; at most about 30% weighted), yet an exact counterfactual Shapley attribution assigns it nearly all of the entropy loss (87-139% for instruction tuning, 102-291% for the preference stage). The larger component we measured is a shared direction rather than typicality: its correlation with the leave-one-prompt-out mean shift exceeds the typicality correlation across the plausible set at every stage of all four models, against null controls near zero, though neither axis explains most of the shift. Where entropy is measured changes the answer: Tulu-3-8B's preference stage carries 29.2% of total entropy loss at a chat-template position and 52.8% over generated continuations, with the same checkpoints and prompts. We report every stage-resolved result under four named position conventions. Code, raw results and six pre-registrations, each hashed before its data existed, are released."

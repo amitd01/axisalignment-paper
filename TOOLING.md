@@ -9,7 +9,7 @@
 | Verification | `results/verify_prereg.py`, `logs/inline_checks.py`, `numdiff.py` resolve paths relative to the script |
 
 ## Version control
-- Public repo `github.com/amitd01/axisalignment-paper`, branch `main`, MIT `LICENSE`.
+- Public repo `github.com/amitd01/axisalignment-paper`, branch `main`, CC BY 4.0 `LICENSE` (the paper, code and data are all under it).
 - `.gitignore`: `.DS_Store`, `__pycache__/`, `Peer Review LLM/` (local-only by decision, see CLAUDE.md).
 - Raw dumps are excluded by policy, not by `.gitignore`; they never enter this tree.
 
