@@ -1,5 +1,7 @@
 # Alignment's Diversity Cost Is Carried by a Small Part of the Shift
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25034717.svg)](https://doi.org/10.5281/zenodo.25034717)
+
 Stage-resolved measurement of diversity collapse across four post-training
 pipelines. Code, raw results and pre-registrations for the paper of the same
 name.
@@ -8,6 +10,7 @@ name.
 **Paper:** [`paper/paper.md`](paper/paper.md) (source of record),
 [`paper/main.tex`](paper/main.tex) (arXiv submission source)
 **Licence:** CC BY 4.0 — see [`LICENSE`](LICENSE)
+**DOI:** [10.5281/zenodo.25034717](https://doi.org/10.5281/zenodo.25034717) (all versions; v1.0.0 is [10.5281/zenodo.25034718](https://doi.org/10.5281/zenodo.25034718))
 
 ---
 
@@ -202,17 +205,28 @@ and the model it came from sits far off the measured regime (47× collapse again
 the 1.5–2.2× actually observed). The claim was withdrawn. §7 of the paper lists
 this and three other overturned conclusions.
 
-## Citing
+## How to cite
+
+Cite the paper with its DOI. The DOI below always resolves to the newest
+version; GitHub's "Cite this repository" button (from `CITATION.cff`) gives
+the same entry in APA or BibTeX.
+
+> Das, A. (2026). *Alignment's Diversity Cost Is Carried by a Small Part of the
+> Shift: Stage-resolved measurement across four post-training pipelines.* Zenodo.
+> https://doi.org/10.5281/zenodo.25034717
 
 ```bibtex
 @misc{das2026diversitycost,
-  title        = {Alignment's Diversity Cost Is Carried by a Small Part of the
-                  Shift: Stage-resolved measurement across four post-training
-                  pipelines},
-  author       = {Das, Amit},
-  year         = {2026},
-  howpublished = {\url{https://github.com/amitd01/axisalignment-paper}}
+  title     = {Alignment's Diversity Cost Is Carried by a Small Part of the
+               Shift: Stage-resolved measurement across four post-training
+               pipelines},
+  author    = {Das, Amit},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25034717},
+  url       = {https://doi.org/10.5281/zenodo.25034717}
 }
 ```
 
-The arXiv identifier will replace `howpublished` once the paper is posted.
+To cite the exact release a result came from, use that version's DOI from the
+Zenodo record (v1.0.0: `10.5281/zenodo.25034718`).
